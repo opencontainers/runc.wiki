@@ -216,5 +216,7 @@ But now Docker is to old … so
     }
 
 Start first time:
+
     sudo runc
+
 now you can check if you are inside of runc
