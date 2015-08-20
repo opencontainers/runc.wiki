@@ -1,9 +1,28 @@
 1. Draft (please review)
 
-### Prerequesits:
+## The Fast Way (Just show me the code!):
+    mkdir -p gocode/github.com/opencontainers
+    export GOPATH=$(pwd)/gocode
+    export PATH=${PATH}:${GOPATH}/bin
+    cd gocode/github.com/opencontainers
+    git clone https://github.com/opencontainers/runc
+    # Hack in a link to libcontainer in runc's checkout
+    cd runc/Godeps/_workspace/src/github.com/opencontainers/
+    mkdir -p runc
+    cd runc
+    ln -s ../../../../../../libcontainer libcontainer
+    cd ${GOPATH}/github.com/opencontainers/runc
+    make
+    sudo make install
+
+
+## The Explained Way:
+
+### Prerequisites:
 
 running golang with golang path set and golang-bin path set …
 (if not yet done ... follow this short introduction)
+
 
 ### 1. create a working directory
 
@@ -11,7 +30,7 @@ running golang with golang path set and golang-bin path set …
 
     vim ~/.profile
 
-add this two lines (fitting to your need)
+add these two lines (fitting to your need)
 
     export GOPATH=~/gocode
 
@@ -29,7 +48,7 @@ create a ‘github.com/opencontainers’ in your GOPATH
     sudo make install
 
 Now I had some Issues with Linux Mint17 and Ubuntu 14.04, while building runc …
-and a small workaround fo fix it:
+and here are small workarounds to fix them:
 
 ### The 1. ISSUE 
 
@@ -74,7 +93,9 @@ and a small workaround fo fix it:
     cd $GOPATH/github.com/opencontainers/runc/
     make
 
-Maybe a Symlink would do it as well (I did not try).
+Symlinking $GOPATH/github.com/opencontainers/runc/Godeps/_workspace/src/github.com/opencontainers/libcontainer to $GOPATH/github.com/opencontainers/runc/libcontainer will also work.
+
+
 ### The 2. ISSUE
 
     torbatux@torbuntu:~/gocode/github.com/opencontainers/runc$ make
