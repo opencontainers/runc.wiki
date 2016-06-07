@@ -7,6 +7,8 @@ But please be careful about the "golang" version.
 if you use 'apt-get install golang'， you will get go1.2 which not work for the build.
 
 
+
+
 what you need to do:
 curl -O https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz
 
@@ -22,8 +24,6 @@ root@vm1:~/gocode/github.com/opencontainers/runc# go version
 go version go1.6 linux/amd64
 
 apt-get install libseccomp-dev
-
-
 
 
 
