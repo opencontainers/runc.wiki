@@ -20,6 +20,7 @@ vim ~/.profile     add   'export PATH=$PATH:/usr/local/go/bin'
 
 source ~/.profile
 
+[check the version now]
 root@vm1:~/gocode/github.com/opencontainers/runc# go version
 go version go1.6 linux/amd64
 
