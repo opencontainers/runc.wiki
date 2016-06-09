@@ -18,9 +18,11 @@ root@vm1:~/gocode/github.com/opencontainers/runc# go version
 go version go1.6 linux/amd64
 
 
-apt-get install libseccomp-dev
+
 
 ###now you can follow the previous link step by step:###
+
+you may need to install libseccomp: apt-get install libseccomp-dev  
 
 you will get:
 
@@ -28,6 +30,5 @@ root@vm1:~/gocode/github.com/opencontainers/runc# runc -v
 runc version 1.0.0-rc1  
 commit: ab10b6068b3f7ec99370eb66bf48592998cc9db1  
 spec: 1.0.0-rc1  
-
 
 
