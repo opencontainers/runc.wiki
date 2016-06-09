@@ -8,7 +8,7 @@ if you use 'apt-get install golang'， you will get go1.2 which is not work for 
 ###what you need to do:####
 curl -O https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz  
 tar xvf go1.6.linux-amd64.tar.gz  
-mv go /usr/local  
+mv go /usr/local  #just for test,can be better
 vim ~/.profile     add   'export PATH=$PATH:/usr/local/go/bin'  
 source ~/.profile
 
@@ -19,7 +19,7 @@ go version go1.6 linux/amd64
 
 apt-get install libseccomp-dev
 
-###now you can follow the instruction step by step:###
+###now you can follow the previous link step by step:###
 
 you will get:
 
