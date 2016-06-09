@@ -2,7 +2,7 @@ previous link:
 https://github.com/opencontainers/runc/wiki/Ubuntu-14.04---Mint17-and-runc
 
 
-But please be careful about the "golang" version.  
+But be careful about the "golang" version.  
 if you use 'apt-get install golang'， you will get go1.2 which is not work for the build.
 
 ###what you need to do:####
