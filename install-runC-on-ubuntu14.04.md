@@ -9,7 +9,8 @@ if you use 'apt-get install golang'， you will get go1.2 which is not work for 
 curl -O https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz  
 tar xvf go1.6.linux-amd64.tar.gz  
 mv go /usr/local       #just for test,can be better   
-vim ~/.profile     add   'export PATH=$PATH:/usr/local/go/bin'  
+vim ~/.profile  
+add   'export PATH=$PATH:/usr/local/go/bin'  
 source ~/.profile
 
 ###check the version now###
