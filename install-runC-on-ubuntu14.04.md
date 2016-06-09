@@ -2,14 +2,11 @@ https://github.com/opencontainers/runc/wiki/Ubuntu-14.04---Mint17-and-runc
 
 this link is pretty good. 
 
-But please be careful about the "golang" version.
+<p>But please be careful about the "golang" version.
 
 if you use 'apt-get install golang'， you will get go1.2 which is not work for the build.
 
-＝＝
-
-
-what you need to do:
+###what you need to do:####
 curl -O https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz
 
 tar xvf go1.6.linux-amd64.tar.gz
@@ -20,18 +17,14 @@ vim ~/.profile     add   'export PATH=$PATH:/usr/local/go/bin'
 
 source ~/.profile
 
-[check the version now]
+###check the version now###
 root@vm1:~/gocode/github.com/opencontainers/runc# go version
 go version go1.6 linux/amd64
 
-＝＝
 
 apt-get install libseccomp-dev
 
-
-
-
-now you can follow the instruction step by step:
+###now you can follow the instruction step by step:###
 
 you will get:
 
